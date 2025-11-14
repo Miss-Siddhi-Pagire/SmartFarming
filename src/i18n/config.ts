@@ -13,7 +13,7 @@ const resources = {
       
       // Landing Page
       "landing.title": "AgriVista",
-      "landing.subtitle": "AI Powered Smart Farming System",
+      "landing.subtitle": "Smart Crop Planning and Advisory System Using AI–ML",
       "landing.description": "Harness the power of AI to make informed decisions about crop selection, yield prediction, and fertilizer management.",
       "landing.getStarted": "Get Started",
       "landing.features.title": "Smart Farming Features",
@@ -82,7 +82,7 @@ const resources = {
       
       // Landing Page
       "landing.title": "एग्रीविस्टा",
-      "landing.subtitle": "एआई संचालित स्मार्ट खेती प्रणाली",
+      "landing.subtitle": "एआई–एमएल आधारित स्मार्ट फसल योजना और परामर्श प्रणाली",
       "landing.description": "फसल चयन, उपज पूर्वानुमान और उर्वरक प्रबंधन के बारे में सूचित निर्णय लेने के लिए AI की शक्ति का उपयोग करें।",
       "landing.getStarted": "शुरू करें",
       "landing.features.title": "स्मार्ट खेती सुविधाएँ",
@@ -151,7 +151,7 @@ const resources = {
       
       // Landing Page
       "landing.title": "ॲग्रीव्हिस्टा",
-      "landing.subtitle": "एआय चालित स्मार्ट शेती प्रणाली",
+      "landing.subtitle": "एआय–एमएल आधारित स्मार्ट पीक नियोजन आणि सल्ला प्रणाली",
       "landing.description": "पीक निवड, उत्पन्न अंदाज आणि खत व्यवस्थापनाबद्दल माहितीपूर्ण निर्णय घेण्यासाठी AI ची शक्ती वापरा.",
       "landing.getStarted": "सुरू करा",
       "landing.features.title": "स्मार्ट शेती वैशिष्ट्ये",
